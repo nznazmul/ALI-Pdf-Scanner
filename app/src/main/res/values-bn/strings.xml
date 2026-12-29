@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ALI PDF Scanner</string>
+    <string name="brand_subtitle">ডকুমেন্ট স্ক্যানার ও পিডিএফ রিডার</string>
+
+    <!-- Tabs -->
+    <string name="tab_all_files">সব ফাইল</string>
+    <string name="tab_recent">সাম্প্রতিক</string>
+    <string name="tab_favorites">প্রিয়</string>
+
+    <!-- Home top bar & search -->
+    <string name="search_hint">পিডিএফ ফাইল খুঁজুন…</string>
+    <string name="cd_search">অনুসন্ধান</string>
+    <string name="cd_clear_search">অনুসন্ধান মুছুন</string>
+    <string name="cd_sort">ফাইল সাজান</string>
+    <string name="cd_settings">সেটিংস ও তথ্য</string>
+    <string name="cd_open_file_picker">ডিভাইস থেকে পিডিএফ খুলুন</string>
+    <string name="cd_refresh">তালিকা রিফ্রেশ করুন</string>
+    <string name="cd_more_actions">%1$s এর আরও অপশন</string>
+    <string name="cd_favorite_toggle">%1$s প্রিয় তালিকায় রাখুন বা সরান</string>
+    <string name="cd_locked_pdf">পাসওয়ার্ড-সুরক্ষিত পিডিএফ</string>
+    <string name="cd_pdf_thumbnail">%1$s এর প্রিভিউ ছবি</string>
+    <string name="cd_back">ফিরে যান</string>
+    <string name="cd_app_logo">ALI PDF লোগো</string>
+
+    <!-- Sort -->
+    <string name="sort_by">সাজানোর ধরন</string>
+    <string name="sort_name">নাম</string>
+    <string name="sort_date">পরিবর্তনের তারিখ</string>
+    <string name="sort_size">ফাইলের আকার</string>
+    <string name="sort_ascending">ছোট থেকে বড়</string>
+    <string name="sort_descending">বড় থেকে ছোট</string>
+
+    <!-- Storage permission banner & rationale -->
+    <string name="permission_banner_title">ডিভাইসের সব পিডিএফ দেখান</string>
+    <string name="permission_banner_body">সব ফোল্ডার থেকে স্বয়ংক্রিয়ভাবে পিডিএফ তালিকা দেখতে স্টোরেজ অনুমতি দিন, অথবা অনুমতি ছাড়াই যেকোনো সময় ফাইল নির্বাচন করুন।</string>
+    <string name="action_grant_access">অনুমতি দিন</string>
+    <string name="action_open_file">ফাইল খুলুন</string>
+    <string name="permission_rationale_title">সব ফাইলের অ্যাক্সেস প্রয়োজন</string>
+    <string name="permission_rationale_message">ALI PDF শুধুমাত্র আপনার ডিভাইসের সব ফোল্ডারে (Downloads, Documents ইত্যাদি) থাকা পিডিএফ ফাইল খুঁজে তালিকাভুক্ত করার জন্য এই অনুমতি ব্যবহার করে। আপনার ফাইল ডিভাইসেই থাকে এবং কখনোই আপলোড করা হয় না।\n\nঅনুমতি না দিলেও আপনি সিস্টেম ফাইল পিকার দিয়ে যেকোনো পিডিএফ খুলতে পারবেন।</string>
+    <string name="permission_rationale_confirm">সেটিংস খুলুন</string>
+    <string name="permission_rationale_dismiss">ফাইল পিকার ব্যবহার করুন</string>
+    <string name="permission_legacy_message">ডিভাইসে সংরক্ষিত পিডিএফ তালিকাভুক্ত করতে স্টোরেজ অনুমতি প্রয়োজন। আপনি সিস্টেম ফাইল পিকার দিয়ে সরাসরি যেকোনো পিডিএফ খুলতে পারেন।</string>
+    <string name="permission_granted_label">সম্পূর্ণ অ্যাক্সেস চালু</string>
+    <string name="permission_limited_label">ফাইল পিকার মোড</string>
+
+    <!-- Empty states -->
+    <string name="empty_all_title">কোনো পিডিএফ পাওয়া যায়নি</string>
+    <string name="empty_all_body">ডিভাইস থেকে পিডিএফ খুলতে + বাটনে ট্যাপ করুন, অথবা সব ফোল্ডার স্ক্যান করতে স্টোরেজ অনুমতি দিন।</string>
+    <string name="empty_recent_title">সাম্প্রতিক কোনো ফাইল নেই</string>
+    <string name="empty_recent_body">লাইব্রেরি থেকে খোলা বা সংরক্ষিত ফাইলগুলো শেষ পড়া পৃষ্ঠাসহ এখানে দেখা যাবে।</string>
+    <string name="empty_favorites_title">প্রিয় তালিকা খালি</string>
+    <string name="empty_favorites_body">দ্রুত খুঁজে পেতে যেকোনো পিডিএফের হার্ট আইকনে ট্যাপ করুন।</string>
+    <string name="empty_search_title">মিল পাওয়া যায়নি</string>
+    <string name="empty_search_body">অন্য কোনো নাম দিয়ে চেষ্টা করুন।</string>
+
+    <!-- File metadata & badges -->
+    <string name="label_page_progress">পৃষ্ঠা %1$d / %2$d</string>
+    <string name="label_encrypted">পাসওয়ার্ডযুক্ত</string>
+    <string name="label_saved_in_app">লাইব্রেরিতে</string>
+    <string name="label_temporary_file">অস্থায়ী কপি</string>
+    <string name="label_pages_count">%1$d পৃষ্ঠা</string>
+    <string name="label_single_page">১ পৃষ্ঠা</string>
+    <string name="label_unknown">অজানা</string>
+    <string name="label_yes">হ্যাঁ</string>
+    <string name="label_no">না</string>
+
+    <!-- File actions -->
+    <string name="action_share">শেয়ার</string>
+    <string name="action_rename">নাম পরিবর্তন</string>
+    <string name="action_delete">মুছে ফেলুন</string>
+    <string name="action_details">বিস্তারিত</string>
+    <string name="action_add_favorite">প্রিয়তে যোগ করুন</string>
+    <string name="action_remove_favorite">প্রিয় থেকে সরান</string>
+    <string name="action_save_to_library">লাইব্রেরিতে সংরক্ষণ</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_confirm">নিশ্চিত করুন</string>
+    <string name="action_close">বন্ধ করুন</string>
+    <string name="action_retry">আবার চেষ্টা করুন</string>
+    <string name="action_open">খুলুন</string>
+    <string name="action_ok">ঠিক আছে</string>
+
+    <!-- Rename dialog -->
+    <string name="rename_title">পিডিএফের নাম পরিবর্তন</string>
+    <string name="rename_label">ফাইলের নাম</string>
+    <string name="rename_empty_error">একটি সঠিক নাম লিখুন।</string>
+    <string name="rename_invalid_chars">নাম থেকে / \\ : * ? \" &lt; &gt; | চিহ্ন বাদ দিন</string>
+    <string name="rename_failed">ফাইলটির নাম পরিবর্তন করা যায়নি। এটি রিড-অনলি হতে পারে।</string>
+    <string name="rename_success">নাম পরিবর্তন হয়েছে</string>
+    <string name="rename_unsupported">এই ফাইল প্রোভাইডারে নাম পরিবর্তন সমর্থিত নয়।</string>
+
+    <!-- Delete dialog -->
+    <string name="delete_title">পিডিএফ মুছে ফেলবেন?</string>
+    <string name="delete_message">\"%1$s\" আপনার ডিভাইস থেকে স্থায়ীভাবে মুছে ফেলা হবে।</string>
+    <string name="delete_failed">ফাইলটি মুছে ফেলা যায়নি। এটি রিড-অনলি হতে পারে।</string>
+    <string name="delete_success">ফাইল মুছে ফেলা হয়েছে</string>
+    <string name="delete_unsupported">এই ফাইল প্রোভাইডারে মুছে ফেলা সমর্থিত নয়।</string>
+
+    <!-- Details dialog -->
+    <string name="details_title">ফাইলের বিবরণ</string>
+    <string name="details_name">নাম</string>
+    <string name="details_size">আকার</string>
+    <string name="details_modified">সর্বশেষ পরিবর্তন</string>
+    <string name="details_pages">মোট পৃষ্ঠা</string>
+    <string name="details_password">পাসওয়ার্ড-সুরক্ষিত</string>
+    <string name="details_location">অবস্থান</string>
+    <string name="details_source_device">ডিভাইস স্টোরেজ</string>
+    <string name="details_source_library">ALI PDF লাইব্রেরি</string>
+    <string name="details_source_content">কন্টেন্ট প্রোভাইডার URI</string>
+
+    <!-- Share & Save to library -->
+    <string name="share_chooser_title">পিডিএফ শেয়ার করুন</string>
+    <string name="share_failed">ফাইলটি শেয়ার করা যায়নি।</string>
+    <string name="save_to_library_banner">অস্থায়ী অনুমতিতে খোলা হয়েছে। সাম্প্রতিক ও প্রিয় তালিকায় রাখতে সংরক্ষণ করুন।</string>
+    <string name="save_to_library_success">ALI PDF লাইব্রেরিতে সংরক্ষিত হয়েছে</string>
+    <string name="save_to_library_failed">লাইব্রেরিতে কপি সংরক্ষণ করা যায়নি।</string>
+
+    <!-- Reader controls -->
+    <string name="reader_page_indicator">%1$d / %2$d</string>
+    <string name="reader_loading">ফাইল খোলা হচ্ছে…</string>
+    <string name="reader_decrypting">ডকুমেন্ট আনলক হচ্ছে…</string>
+    <string name="reader_scroll_vertical">উপর-নিচ স্ক্রল</string>
+    <string name="reader_scroll_horizontal">পেজ সোয়াইপ</string>
+    <string name="reader_night_mode">নাইট মোড</string>
+    <string name="reader_jump_title">পৃষ্ঠায় যান</string>
+    <string name="reader_jump_hint">পৃষ্ঠা নম্বর (১–%1$d)</string>
+    <string name="reader_jump_go">যান</string>
+    <string name="reader_jump_invalid">১ থেকে %1$d এর মধ্যে একটি সংখ্যা লিখুন।</string>
+    <string name="reader_resumed_snackbar">পৃষ্ঠা %1$d থেকে আবার শুরু হয়েছে</string>
+    <string name="cd_toggle_scroll_mode">স্ক্রল বা সোয়াইপ মোড পরিবর্তন</string>
+    <string name="cd_toggle_night_mode">নাইট মোড চালু বা বন্ধ করুন</string>
+    <string name="cd_jump_to_page">নির্দিষ্ট পৃষ্ঠায় যান</string>
+    <string name="cd_pdf_page">পৃষ্ঠা %1$d</string>
+    <string name="cd_toggle_password">পাসওয়ার্ড দেখান বা লুকান</string>
+
+    <!-- Password dialog -->
+    <string name="password_title">পাসওয়ার্ড প্রয়োজন</string>
+    <string name="password_message">\"%1$s\" ফাইলটি পাসওয়ার্ড-সুরক্ষিত। খুলতে পাসওয়ার্ড লিখুন। ডকুমেন্ট বন্ধ করলে এবং প্রতিবার অ্যাপ চালু করলে অস্থায়ী ডিক্রিপ্ট ফাইল মুছে ফেলা হয়।</string>
+    <string name="password_hint">পিডিএফ পাসওয়ার্ড</string>
+    <string name="password_wrong">পাসওয়ার্ড ভুল হয়েছে। আবার চেষ্টা করুন।</string>
+    <string name="password_empty">দয়া করে পাসওয়ার্ড লিখুন।</string>
+    <string name="password_unlock">আনলক করুন</string>
+
+    <!-- Errors -->
+    <string name="error_corrupt_title">পিডিএফটি খোলা যাচ্ছে না</string>
+    <string name="error_corrupt_message">ফাইলটি ক্ষতিগ্রস্ত, অসম্পূর্ণ বা সঠিক পিডিএফ ফরম্যাটে নেই।</string>
+    <string name="error_access_title">ফাইলটি পাওয়া যাচ্ছে না</string>
+    <string name="error_access_message">ALI PDF ফাইলটি পড়তে পারেনি। এটি সরানো, মুছে ফেলা বা অনুমতির মেয়াদ শেষ হতে পারে।</string>
+    <string name="error_out_of_memory">ডিভাইসের মেমোরি কম থাকায় ফাইলটি খোলা যায়নি। অন্য অ্যাপ বন্ধ করে আবার চেষ্টা করুন।</string>
+
+    <!-- Settings sheet -->
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_appearance">থিম</string>
+    <string name="theme_system">সিস্টেম</string>
+    <string name="theme_light">হালকা</string>
+    <string name="theme_dark">অন্ধকার</string>
+    <string name="settings_language">ভাষা</string>
+    <string name="lang_system">সিস্টেম</string>
+    <string name="lang_english">English</string>
+    <string name="lang_bengali">বাংলা</string>
+    <string name="settings_storage">স্টোরেজ অনুমতি</string>
+    <string name="settings_manage_storage">অনুমতি পরিচালনা</string>
+    <string name="settings_ad_privacy">বিজ্ঞাপন গোপনীয়তা</string>
+    <string name="settings_ad_privacy_subtitle">বিজ্ঞাপন সম্মতি পরিবর্তন করুন</string>
+    <string name="settings_legal_section">আইনগত ও তথ্য</string>
+    <string name="menu_privacy_policy">গোপনীয়তা নীতি</string>
+    <string name="menu_terms_conditions">শর্তাবলী</string>
+    <string name="menu_about">ALI PDF সম্পর্কে</string>
+
+    <!-- Favorites snackbars -->
+    <string name="favorite_added">প্রিয় তালিকায় যোগ হয়েছে</string>
+    <string name="favorite_removed">প্রিয় তালিকা থেকে সরানো হয়েছে</string>
+
+    <!-- About screen -->
+    <string name="about_version">সংস্করণ %1$s</string>
+    <string name="about_description">ALI PDF Scanner হলো বাংলা ও ইংরেজি ব্যবহারকারীদের জন্য তৈরি দ্রুত ও নিরাপদ ডকুমেন্ট স্ক্যানার ও পিডিএফ রিডার। কাগজ স্ক্যান করে পিডিএফ তৈরি করুন, আইডি কার্ডের দুই পাশ এক পৃষ্ঠায় সাজান, ছবি থেকে ইংরেজি টেক্সট বের করুন, ছবিকে পিডিএফ বানান, মার্জ বা স্প্লিট করুন এবং বড় পিডিএফ সহজে পড়ুন।</string>
+    <string name="about_features_heading">অন্তর্ভুক্ত বৈশিষ্ট্য</string>
+    <string name="about_features_body">• ক্যামেরা স্ক্যান থেকে পিডিএফ (ML Kit স্ক্যানার + CameraX ফলব্যাক)\n• আইডি কার্ড স্ক্যান (সামনে ও পেছনে এক পৃষ্ঠায়)\n• ছবি থেকে টেক্সট (অফলাইন ইংরেজি/ল্যাটিন OCR)\n• গ্যালারির ছবি থেকে পিডিএফ (Photo Picker)\n• পিডিএফ মার্জ ও স্প্লিট টুল\n• জুম, নাইট মোড, পাসওয়ার্ড সমর্থন ও বাংলা/ইংরেজি ভাষা পরিবর্তন</string>
+    <string name="about_licenses_heading">ওপেন-সোর্স লাইসেন্স</string>
+    <string name="about_licenses_body">• Apache PDFBox / PdfBox-Android — Apache License 2.0\n• AndroidX (Jetpack Compose, Room, DataStore, AppCompat) — Apache License 2.0\n• Material Components &amp; Icons — Apache License 2.0\n• Kotlin Coroutines — Apache License 2.0\n• Lora, Plus Jakarta Sans, Noto Sans Bengali — SIL Open Font License 1.1</string>
+    <string name="about_legal_heading">আইনগত</string>
+    <string name="about_roadmap_heading">পরবর্তী পরিকল্পনা</string>
+    <string name="about_roadmap_body">পিডিএফ বুকমার্ক, হাইলাইট এবং DOCX, XLSX, PPTX ভিউ পরবর্তী আপডেটে যুক্ত হবে।</string>
+
+    <!-- Terms & Conditions -->
+    <string name="terms_updated">সর্বশেষ আপডেট: ডিসেম্বর ২০২৬</string>
+    <string name="terms_section_1_title">১. শর্তাবলী গ্রহণ</string>
+    <string name="terms_section_1_body">ALI PDF ইনস্টল বা ব্যবহার করার মাধ্যমে আপনি এই শর্তাবলীতে সম্মত হচ্ছেন। সম্মত না হলে অনুগ্রহ করে অ্যাপটি ব্যবহার করা বন্ধ করুন।</string>
+    <string name="terms_section_2_title">২. অনুমোদিত ব্যবহার</string>
+    <string name="terms_section_2_body">ALI PDF আপনাকে আপনার Android ডিভাইসে পিডিএফ দেখা, সাজানো, নাম পরিবর্তন, শেয়ার ও মুছে ফেলার সীমিত এবং প্রত্যাহারযোগ্য অনুমতি প্রদান করে।</string>
+    <string name="terms_section_3_title">৩. আপনার ফাইল ও দায়িত্ব</string>
+    <string name="terms_section_3_body">আপনি যে ফাইলগুলো খুলবেন, শেয়ার করবেন বা মুছে ফেলবেন তার সম্পূর্ণ দায়িত্ব আপনার। অ্যাপ থেকে ফাইল মুছে ফেললে তা ডিভাইস থেকে স্থায়ীভাবে মুছে যেতে পারে। গুরুত্বপূর্ণ ফাইলের ব্যাকআপ রাখুন।</string>
+    <string name="terms_section_4_title">৪. বিজ্ঞাপন</string>
+    <string name="terms_section_4_body">ALI PDF Google AdMob বিজ্ঞাপন দ্বারা সমর্থিত (হোম স্ক্রিনে ব্যানার এবং পিডিএফ বন্ধ করার পর মাঝেমধ্যে ইন্টারস্টিশিয়াল)। অ্যাপ চালুর সময় বা পড়ার সময় কোনো বিজ্ঞাপন দেখানো হয় না।</string>
+    <string name="terms_section_5_title">৫. ওয়ারেন্টিহীন সেবা ও সীমাবদ্ধতা</string>
+    <string name="terms_section_5_body">অ্যাপটি \"যেমন আছে\" ভিত্তিতে প্রদান করা হয়। ডেটা হারানো, ক্ষতিগ্রস্ত ফাইল বা তৃতীয় পক্ষের বিজ্ঞাপন বিষয়বস্তুর জন্য আমরা দায়ী নই।</string>
+    <string name="terms_section_6_title">৬. শর্তাবলীর পরিবর্তন</string>
+    <string name="terms_section_6_body">ভবিষ্যতের সংস্করণে এই শর্তাবলী হালনাগাদ হতে পারে। হালনাগাদের পর অ্যাপ ব্যবহার অব্যাহত রাখা নতুন শর্তাবলী গ্রহণের ইঙ্গিত দেয়।</string>
+
+    <!-- Privacy Policy -->
+    <string name="privacy_updated">সর্বশেষ আপডেট: ডিসেম্বর ২০২৬</string>
+    <string name="privacy_section_1_title">১. আপনার পিডিএফ ফাইল ডিভাইসেই থাকে</string>
+    <string name="privacy_section_1_body">ALI PDF-এ কোনো অ্যাকাউন্ট বা ক্লাউড সিঙ্ক নেই। আপনার পিডিএফের বিষয়বস্তু, নাম, পাসওয়ার্ড, সাম্প্রতিক বা প্রিয় তালিকা আমাদের কোনো সার্ভারে পাঠানো হয় না। saved_pdfs, থাম্বনেইল ক্যাশ এবং লোকাল ডেটাবেস Android ব্যাকআপ থেকে বাদ রাখা হয়েছে।</string>
+    <string name="privacy_section_2_title">২. পাসওয়ার্ড-সুরক্ষিত পিডিএফ ও থাম্বনেইল</string>
+    <string name="privacy_section_2_body">পাসওয়ার্ড-সুরক্ষিত পিডিএফের জন্য কখনোই থাম্বনেইল তৈরি বা ক্যাশ করা হয় না; পরিবর্তে লক আইকন দেখানো হয়। আনলক করার সময় তৈরি অস্থায়ী ডিক্রিপ্ট ফাইল বন্ধ করার সময় এবং প্রতিবার অ্যাপ চালু হলে মুছে ফেলা হয়।</string>
+    <string name="privacy_section_3_title">৩. বিজ্ঞাপন ও Google AdMob কর্তৃক সংগৃহীত ডেটা</string>
+    <string name="privacy_section_3_body">ALI PDF Google Mobile Ads SDK এর মাধ্যমে Google AdMob বিজ্ঞাপন প্রদর্শন করে। বিজ্ঞাপন লোড করার আগে Google UMP SDK এর মাধ্যমে প্রয়োজনীয় সম্মতি চাওয়া হয়। সম্মতি আপডেট ব্যর্থ হলেও (যেমন অফলাইনে) শুধুমাত্র ConsentInformation.canRequestAds() true হলেই বিজ্ঞাপন চালু করা হয়।\n\nGoogle Mobile Ads SDK বিজ্ঞাপন, অ্যানালিটিক্স, জালিয়াতি প্রতিরোধ এবং নিরাপত্তার জন্য নিচের ডেটা স্বয়ংক্রিয়ভাবে সংগ্রহ ও শেয়ার করতে পারে (HTTPS/TLS এর মাধ্যমে এনক্রিপ্টেড):\n\n• আনুমানিক অবস্থান (IP ঠিকানা থেকে)\n• অ্যাপের ইন্টারঅ্যাকশন (চালু করা, ট্যাপ, বিজ্ঞাপন দেখা)\n• ডায়াগনস্টিক ও পারফরম্যান্স তথ্য (লঞ্চ টাইম, SDK টেলিমেট্রি)\n• ডিভাইস আইডেন্টিফায়ার (Android Advertising ID, App Set ID)</string>
+    <string name="privacy_section_4_title">৪. আপনার সম্মতি ও নিয়ন্ত্রণ</string>
+    <string name="privacy_section_4_body">প্রযোজ্য অঞ্চলে (যেমন EEA/UK) আপনি সেটিংস → বিজ্ঞাপন গোপনীয়তা থেকে যেকোনো সময় সম্মতি পরিবর্তন করতে পারেন। ডিভাইসের Google সেটিংস থেকে আপনার Advertising ID রিসেট করতে পারেন। Google এর গোপনীয়তা নীতি: policies.google.com/privacy।</string>
+    <string name="privacy_section_5_title">৫. স্টোরেজ অনুমতি</string>
+    <string name="privacy_section_5_body">স্টোরেজ অনুমতি (Android 8–10) বা সব ফাইলের অ্যাক্সেস (Android 11+) শুধুমাত্র ডিভাইসের পিডিএফ তালিকাভুক্ত করতে ব্যবহৃত হয়। এটি প্রত্যাখ্যান করলেও সিস্টেম ফাইল পিকার দিয়ে ফাইল খোলা যাবে।</string>
+    <string name="privacy_section_6_title">৬. ক্যামেরা স্ক্যানার, Photo Picker ও অফলাইন OCR</string>
+    <string name="privacy_section_6_body">মূল ডকুমেন্ট স্ক্যানারটি কোনো ক্যামেরা অনুমতি ছাড়াই Google ML Kit Document Scanner ব্যবহার করে। Play Services না থাকলে বিকল্প CameraX স্ক্যানার শুধুমাত্র স্ক্যান করার সময় ক্যামেরা অনুমতি চায়। ছবি নির্বাচনের জন্য অনুমতিবিহীন Android Photo Picker ব্যবহৃত হয়। OCR সম্পূর্ণ ডিভাইসেই সম্পন্ন হয় এবং অস্থায়ী স্ক্যান ছবি সংরক্ষণের পর ও প্রতিবার অ্যাপ চালু হলে মুছে ফেলা হয়।</string>
+    <string name="privacy_open_google_policy">Google গোপনীয়তা নীতি দেখুন</string>
+    <string name="privacy_manage_consent">বিজ্ঞাপন গোপনীয়তা অপশন খুলুন</string>
+    <string name="privacy_browser_error">লিংক খোলার জন্য কোনো ব্রাউজার পাওয়া যায়নি।</string>
+    <string name="consent_form_error">এই মুহূর্তে গোপনীয়তা অপশন খোলা যাচ্ছে না।</string>
+    <string name="ad_banner_placeholder">বিজ্ঞাপন</string>
+
+    <!-- Phase 2: Merge PDF Tool -->
+    <string name="cd_tools">পিডিএফ টুলস</string>
+    <string name="merge_title">পিডিএফ মার্জ</string>
+    <string name="merge_subtitle">দুই বা ততোধিক পিডিএফ একসাথে যুক্ত করুন</string>
+    <string name="merge_clear_all">মুছুন</string>
+    <string name="merge_empty_title">মার্জ করার জন্য পিডিএফ বেছে নিন</string>
+    <string name="merge_empty_body">ডিভাইস বা ALI PDF লাইব্রেরি থেকে দুই বা ততোধিক পিডিএফ নির্বাচন করুন, ক্রম সাজান এবং একটি ডকুমেন্টে যুক্ত করুন।</string>
+    <string name="merge_add_from_device">ডিভাইস থেকে</string>
+    <string name="merge_add_from_library">লাইব্রেরি থেকে</string>
+    <string name="merge_queue_summary">%1$d টি ফাইল নির্বাচিত</string>
+    <string name="merge_queue_summary_pages">%1$d টি ফাইল · %2$d পৃষ্ঠা</string>
+    <string name="merge_button">মার্জ করুন</string>
+    <string name="merge_need_two_hint">মার্জ করতে কমপক্ষে ২টি পিডিএফ বেছে নিন</string>
+    <string name="merge_status_inspecting">যাচাই হচ্ছে…</string>
+    <string name="merge_status_locked_tap">পাসওয়ার্ডযুক্ত · আনলক করতে ট্যাপ করুন</string>
+    <string name="merge_status_unlocked">মার্জের জন্য আনলক হয়েছে</string>
+    <string name="merge_status_corrupt">ক্ষতিগ্রস্ত বা অপাঠ্য</string>
+    <string name="merge_duplicates_skipped">%1$d টি ডুপ্লিকেট ফাইল বাদ দেওয়া হয়েছে</string>
+    <string name="cd_move_up">%1$s উপরে নিন</string>
+    <string name="cd_move_down">%1$s নিচে নিন</string>
+    <string name="cd_remove_file">%1$s তালিকা থেকে সরান</string>
+
+    <!-- Library picker sheet -->
+    <string name="merge_picker_title">লাইব্রেরি থেকে যোগ করুন</string>
+    <string name="merge_picker_empty">আপনার লাইব্রেরিতে এখনো কোনো পিডিএফ নেই।</string>
+    <string name="merge_picker_add_count">যোগ করুন (%1$d)</string>
+
+    <!-- Merge password prompt -->
+    <string name="merge_password_message">\"%1$s\" ফাইলটি পাসওয়ার্ড-সুরক্ষিত। মার্জের জন্য আনলক করতে পাসওয়ার্ড লিখুন। পাসওয়ার্ড শুধু মেমোরিতেই থাকে এবং অস্থায়ী ডিক্রিপ্ট ফাইল স্বয়ংক্রিয়ভাবে মুছে যায়।</string>
+    <string name="merge_password_verifying">পাসওয়ার্ড যাচাই হচ্ছে…</string>
+
+    <!-- Merge output name dialog -->
+    <string name="merge_name_title">মার্জ করা পিডিএফ সংরক্ষণ</string>
+    <string name="merge_name_label">ফাইলের নাম</string>
+    <string name="merge_name_helper">ALI PDF লাইব্রেরিতে সংরক্ষিত হবে</string>
+
+    <!-- Merge progress dialog -->
+    <string name="merge_progress_title">পিডিএফ মার্জ হচ্ছে…</string>
+    <string name="merge_progress_preparing">%2$d টির মধ্যে %1$d নম্বর ফাইল প্রস্তুত হচ্ছে…</string>
+    <string name="merge_progress_combining">ডকুমেন্টগুলো একত্রিত হচ্ছে…</string>
+
+    <!-- Merge success dialog -->
+    <string name="merge_success_title">পিডিএফ মার্জ সম্পন্ন</string>
+    <string name="merge_success_body">আপনার ALI PDF লাইব্রেরিতে সংরক্ষিত হয়েছে।</string>
+    <string name="merge_done">সম্পন্ন</string>
+
+    <!-- Merge error dialog -->
+    <string name="merge_error_title">মার্জ ব্যর্থ হয়েছে</string>
+    <string name="merge_error_missing_password">মার্জ করার আগে \"%1$s\" ফাইলের পাসওয়ার্ড প্রয়োজন।</string>
+    <string name="merge_error_wrong_password">\"%1$s\" ফাইলের পাসওয়ার্ড ভুল হয়েছে।</string>
+    <string name="merge_error_corrupt">\"%1$s\" ফাইলটি ক্ষতিগ্রস্ত বা অপাঠ্য।</string>
+    <string name="merge_error_access">\"%1$s\" ফাইলটি পড়া যায়নি। এটি সরানো বা অনুমতির মেয়াদ শেষ হতে পারে।</string>
+    <string name="merge_error_oom">ফাইলগুলো মার্জ করার মতো পর্যাপ্ত মেমোরি নেই। কম ফাইল নিয়ে চেষ্টা করুন।</string>
+    <string name="merge_error_generic">মার্জ সম্পন্ন করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="merge_remove_problem_file">ফাইলটি সরান</string>
+
+    <!-- Tools bottom sheet -->
+    <string name="tools_sheet_title">পিডিএফ টুলস</string>
+    <string name="tools_merge_subtitle">দুই বা ততোধিক পিডিএফ একসাথে যুক্ত করুন</string>
+    <string name="tools_split_title">পিডিএফ স্প্লিট</string>
+    <string name="tools_split_subtitle">নির্দিষ্ট পৃষ্ঠা বা রেঞ্জ আলাদা করুন</string>
+
+    <!-- Phase 2b: Split PDF Tool -->
+    <string name="split_title">পিডিএফ স্প্লিট</string>
+    <string name="split_subtitle">নির্দিষ্ট পৃষ্ঠা বা রেঞ্জ আলাদা করুন</string>
+    <string name="split_empty_title">স্প্লিট করার জন্য একটি পিডিএফ বেছে নিন</string>
+    <string name="split_empty_body">নির্দিষ্ট পৃষ্ঠা আলাদা করতে, রেঞ্জ অনুযায়ী ভাগ করতে অথবা প্রতিটি পৃষ্ঠা আলাদা ফাইল হিসেবে সংরক্ষণ করতে একটি পিডিএফ নির্বাচন করুন।</string>
+    <string name="split_change_file">পরিবর্তন</string>
+    <string name="split_mode_label">স্প্লিট মোড</string>
+    <string name="split_mode_one_pdf">একটি পিডিএফ</string>
+    <string name="split_mode_by_range">রেঞ্জ অনুযায়ী</string>
+    <string name="split_mode_each_page">প্রতিটি পৃষ্ঠা</string>
+    <string name="split_mode_one_desc">নির্বাচিত সব পৃষ্ঠা একটি নতুন পিডিএফে যুক্ত করুন।</string>
+    <string name="split_mode_range_desc">কমা দিয়ে আলাদা করা প্রতিটি পৃষ্ঠা বা রেঞ্জ আলাদা পিডিএফে সংরক্ষণ করুন।</string>
+    <string name="split_mode_each_desc">নির্বাচিত প্রতিটি পৃষ্ঠা আলাদাভাবে সংরক্ষণ করুন। খালি রাখলে সব পৃষ্ঠা আলাদা হবে।</string>
+    <string name="split_range_label">পৃষ্ঠা বা রেঞ্জ</string>
+    <string name="split_range_hint">যেমন: 1-3, 5, 8-10</string>
+    <string name="split_range_each_hint">সব পৃষ্ঠার জন্য খালি রাখুন (যেমন: 1-4, 7)</string>
+    <string name="split_preset_all">সব</string>
+    <string name="split_preset_first_half">প্রথম অর্ধেক</string>
+    <string name="split_preset_second_half">দ্বিতীয় অর্ধেক</string>
+    <string name="split_range_error_empty">পৃষ্ঠা নম্বর বা রেঞ্জ লিখুন।</string>
+    <string name="split_range_error_syntax">শুধুমাত্র সংখ্যা, হাইফেন এবং কমা ব্যবহার করুন (যেমন: 1-3, 5)।</string>
+    <string name="split_range_error_bounds">১ থেকে %1$d এর মধ্যে পৃষ্ঠা নম্বর লিখুন।</string>
+    <string name="split_range_error_reversed">রেঞ্জের শুরুর সংখ্যা শেষের সংখ্যার চেয়ে বড় হতে পারবে না।</string>
+    <string name="split_preview_single">১টি নতুন পিডিএফ তৈরি হবে</string>
+    <string name="split_preview_multi">%1$dটি নতুন পিডিএফ তৈরি হবে</string>
+    <string name="split_output_prefix_label">আউটপুট ফাইলের নামের শুরু</string>
+    <string name="split_output_prefix_helper">ALI PDF লাইব্রেরিতে সংরক্ষিত হবে</string>
+    <string name="split_button">স্প্লিট করুন</string>
+    <string name="split_button_unlock">আনলক ও স্প্লিট</string>
+    <string name="split_picker_title">একটি পিডিএফ বেছে নিন</string>
+    <string name="split_password_message">\"%1$s\" ফাইলটি পাসওয়ার্ড-সুরক্ষিত। স্প্লিট করতে পাসওয়ার্ড লিখুন। পাসওয়ার্ড শুধু মেমোরিতেই থাকে এবং অস্থায়ী ফাইল স্বয়ংক্রিয়ভাবে মুছে যায়।</string>
+    <string name="split_progress_title">পিডিএফ স্প্লিট হচ্ছে…</string>
+    <string name="split_progress_step">%2$d টির মধ্যে %1$d নম্বর ফাইল তৈরি হচ্ছে…</string>
+    <string name="split_success_title_single">পিডিএফ তৈরি সম্পন্ন</string>
+    <string name="split_success_title_multi">%1$dটি পিডিএফ তৈরি সম্পন্ন</string>
+    <string name="split_success_body">আপনার ALI PDF লাইব্রেরিতে সংরক্ষিত হয়েছে।</string>
+    <string name="split_error_title">স্প্লিট ব্যর্থ হয়েছে</string>
+    <string name="split_error_missing_password">স্প্লিট করার আগে পিডিএফের পাসওয়ার্ড লিখুন।</string>
+    <string name="split_error_wrong_password">পাসওয়ার্ড ভুল হয়েছে। আবার চেষ্টা করুন।</string>
+    <string name="split_error_corrupt">ফাইলটি ক্ষতিগ্রস্ত বা অপাঠ্য।</string>
+    <string name="split_error_access">ফাইলটি পড়া যায়নি। এটি সরানো বা অনুমতির মেয়াদ শেষ হতে পারে।</string>
+    <string name="split_error_oom">ফাইলটি স্প্লিট করার মতো পর্যাপ্ত মেমোরি নেই। কম পৃষ্ঠা নিয়ে চেষ্টা করুন।</string>
+    <string name="split_error_no_pages">স্প্লিট করার জন্য কোনো সঠিক পৃষ্ঠা নির্বাচন করা হয়নি।</string>
+    <string name="split_error_generic">স্প্লিট সম্পন্ন করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="split_status_unlocked">স্প্লিটের জন্য আনলক হয়েছে</string>
+    <string name="split_open_first">প্রথমটি খুলুন</string>
+
+    <!-- Redesign & Navigation -->
+    <string name="brand_prefix">ALI PDF</string>
+    <string name="brand_suffix">Scanner</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_tools">টুলস</string>
+    <string name="tab_scanned">স্ক্যান করা</string>
+    <string name="label_scanned_badge">স্ক্যান</string>
+    <string name="cd_scan_document">ডকুমেন্ট স্ক্যান করে পিডিএফ বানান</string>
+    <string name="empty_scanned_title">এখনো কোনো স্ক্যান করা পিডিএফ নেই</string>
+    <string name="empty_scanned_body">কাগজপত্র, আইডি কার্ড স্ক্যান করুন অথবা ছবি থেকে পিডিএফ তৈরি করুন।</string>
+    <string name="action_scan_now">এখনই স্ক্যান করুন</string>
+
+    <!-- Quick Actions -->
+    <string name="quick_id_card">আইডি কার্ড</string>
+    <string name="quick_image_to_text">ছবি থেকে টেক্সট</string>
+    <string name="quick_scan_photo">স্ক্যান ছবি</string>
+    <string name="quick_import_files">ফাইল ইমপোর্ট</string>
+
+    <!-- Tools Hub -->
+    <string name="tools_hub_title">সব পিডিএফ টুলস</string>
+    <string name="tools_hub_subtitle">অফলাইনে স্ক্যান, কনভার্ট, টেক্সট বের ও ফাইল সাজান।</string>
+    <string name="tools_section_capture">স্ক্যান ও কনভার্ট</string>
+    <string name="tools_section_organize">পিডিএফ সাজান</string>
+    <string name="tool_scan_pdf_title">ক্যামেরা স্ক্যান থেকে পিডিএফ</string>
+    <string name="tool_scan_pdf_subtitle">একাধিক পৃষ্ঠা স্ক্যান, ক্রপ ও ফিল্টার</string>
+    <string name="tool_id_card_title">আইডি কার্ড স্ক্যান</string>
+    <string name="tool_id_card_subtitle">সামনে ও পেছনে এক A4 পিডিএফে</string>
+    <string name="tool_ocr_title">ছবি থেকে টেক্সট (OCR)</string>
+    <string name="tool_ocr_subtitle">অফলাইনে ইংরেজি/ল্যাটিন লেখা বের করুন</string>
+    <string name="tool_images_to_pdf_title">ছবি থেকে পিডিএফ</string>
+    <string name="tool_images_to_pdf_subtitle">ছবি বাছুন, সাজান ও পিডিএফ বানান</string>
+
+    <!-- Shared Scanner UI -->
+    <string name="scan_saved_title">লাইব্রেরিতে সংরক্ষিত</string>
+    <string name="scan_saved_body">আপনার নতুন পিডিএফটি খোলা বা শেয়ার করার জন্য প্রস্তুত।</string>
+    <string name="action_done">সম্পন্ন</string>
+    <string name="scan_save_failed">স্ক্যান করা পিডিএফ সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="mlkit_fallback_notice">এই ডিভাইসে বিল্ট-ইন স্ক্যানার চালু হয়েছে।</string>
+    <string name="scan_output_name_label">ফাইলের নাম</string>
+    <string name="scan_saving_progress">%2$d টির মধ্যে %1$d সংরক্ষণ হচ্ছে…</string>
+    <string name="action_save_pdf">পিডিএফ সংরক্ষণ করুন</string>
+    <string name="action_rotate">ঘোরান</string>
+    <string name="action_crop">ধার কাটুন</string>
+    <string name="action_move_up">উপরে নিন</string>
+    <string name="action_move_down">নিচে নিন</string>
+    <string name="action_add_page">পৃষ্ঠা যোগ</string>
+    <string name="action_next">রিভিউ</string>
+    <string name="action_scan">স্ক্যান</string>
+    <string name="action_retake">আবার তুলুন</string>
+    <string name="action_gallery">গ্যালারি</string>
+    <string name="action_camera">ক্যামেরা</string>
+    <string name="action_copy">কপি</string>
+    <string name="action_save_as_pdf">টেক্সট পিডিএফ হিসেবে সংরক্ষণ</string>
+    <string name="cd_scan_preview">স্ক্যান করা পৃষ্ঠার প্রিভিউ</string>
+    <string name="cd_toggle_flash">ফ্ল্যাশ চালু বা বন্ধ করুন</string>
+
+    <!-- CameraX Fallback -->
+    <string name="camera_permission_title">ক্যামেরা অনুমতি প্রয়োজন</string>
+    <string name="camera_permission_rationale_body">ডিভাইসেই ডকুমেন্ট স্ক্যান করে পিডিএফ তৈরি করতে ক্যামেরা অনুমতি দিন। আপনার ছবি কখনো আপলোড করা হয় না।</string>
+    <string name="camera_permission_denied_body">ক্যামেরা অনুমতি বন্ধ আছে। স্ক্যান করতে অ্যাপ সেটিংস থেকে অনুমতি দিন।</string>
+    <string name="action_allow_camera">অনুমতি দিন</string>
+    <string name="action_open_settings">সেটিংস খুলুন</string>
+    <string name="camerax_fallback_badge">ডকুমেন্ট স্ক্যানার</string>
+    <string name="camera_capture_error">ছবি তোলা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="camera_unavailable_error">এই ডিভাইসে ক্যামেরা পাওয়া যায়নি। এর বদলে গ্যালারি থেকে ছবি নির্বাচন করতে পারেন।</string>
+    <string name="cd_pick_gallery">গ্যালারি থেকে ছবি নির্বাচন করুন</string>
+    <string name="scan_review_title">রিভিউ (%1$d)</string>
+    <string name="scan_filter_label">ফিল্টার</string>
+    <string name="filter_original">মূল</string>
+    <string name="filter_enhanced">স্পষ্ট</string>
+    <string name="filter_grayscale">গ্রেস্কেল</string>
+    <string name="filter_bw">সাদা-কালো</string>
+    <string name="crop_edges_title">চারপাশ ছাঁটাই</string>
+    <string name="crop_top">উপরের অংশ</string>
+    <string name="crop_bottom">নিচের অংশ</string>
+    <string name="crop_left">বামের অংশ</string>
+    <string name="crop_right">ডানের অংশ</string>
+
+    <!-- ID Card Scan -->
+    <string name="idcard_intro">আইডি কার্ডের সামনে ও পেছনের ছবি তুলে একটি A4 পিডিএফ পৃষ্ঠায় সুন্দরভাবে সাজান।</string>
+    <string name="idcard_front_label">সামনের পাশ</string>
+    <string name="idcard_back_label">পেছনের পাশ</string>
+    <string name="idcard_tap_to_capture">স্ক্যান বা গ্যালারি থেকে নিতে ট্যাপ করুন</string>
+    <string name="idcard_swap_sides">সামনে-পেছনে অদলবদল করুন</string>
+    <string name="idcard_layout_label">পৃষ্ঠার লেআউট</string>
+    <string name="idcard_layout_stacked">উপরে-নিচে</string>
+    <string name="idcard_layout_side_by_side">পাশাপাশি</string>
+    <string name="idcard_create_pdf">আইডি কার্ড পিডিএফ তৈরি করুন</string>
+    <string name="idcard_saving">পিডিএফ তৈরি হচ্ছে…</string>
+    <string name="idcard_save_failed">আইডি কার্ড পিডিএফ তৈরি করা যায়নি। দুটি ছবিই যাচাই করে আবার চেষ্টা করুন।</string>
+
+    <!-- Image to Text (OCR) -->
+    <string name="ocr_script_notice">অফলাইন OCR শুধুমাত্র ইংরেজি/ল্যাটিন লেখা সমর্থন করে। অফলাইন ML Kit মডেলে বাংলা লেখা শনাক্তকরণ যুক্ত নেই।</string>
+    <string name="ocr_recognizing">টেক্সট বের করা হচ্ছে…</string>
+    <string name="ocr_no_text_found">এই ছবিতে কোনো পড়ার মতো ইংরেজি/ল্যাটিন লেখা পাওয়া যায়নি।</string>
+    <string name="ocr_failed">ছবিটি থেকে টেক্সট পড়া যায়নি।</string>
+    <string name="ocr_save_pdf_failed">টেক্সটটি পিডিএফ হিসেবে সংরক্ষণ করা যায়নি।</string>
+    <string name="ocr_result_label">শনাক্তকৃত টেক্সট</string>
+    <string name="ocr_counts">%1$d শব্দ · %2$d অক্ষর</string>
+    <string name="ocr_placeholder">বের করা টেক্সট এখানে দেখা যাবে…</string>
+    <string name="ocr_copied_toast">টেক্সট কপি হয়েছে</string>
+    <string name="ocr_pdf_heading">Scanned Text</string>
+
+    <!-- Import Images to PDF -->
+    <string name="imgpdf_empty_title">ছবি থেকে পিডিএফ তৈরি করুন</string>
+    <string name="imgpdf_empty_body">অনুমতিবিহীন সিস্টেম Photo Picker দিয়ে এক বা একাধিক ছবি নির্বাচন করুন।</string>
+    <string name="action_select_images">ছবি নির্বাচন করুন</string>
+    <string name="action_add_images">আরও ছবি যোগ করুন</string>
+    <string name="imgpdf_page_size">পৃষ্ঠার মাপ</string>
+    <string name="imgpdf_quality">মান</string>
+    <string name="page_size_a4">A4</string>
+    <string name="page_size_letter">Letter</string>
+    <string name="page_size_fit">ছবি অনুযায়ী</string>
+    <string name="quality_compact">ছোট</string>
+    <string name="quality_balanced">মাঝারি</string>
+    <string name="quality_high">উচ্চ</string>
+    <string name="imgpdf_page_label">পৃষ্ঠা %1$d</string>
+    <string name="imgpdf_create_count">পিডিএফ তৈরি (%1$d)</string>
+    <string name="imgpdf_save_failed">নির্বাচিত ছবিগুলো থেকে পিডিএফ তৈরি করা যায়নি।</string>
+
+    <!-- Onboarding replay & Offline internet prompt -->
+    <string name="settings_replay_tour">অ্যাপ ট্যুর আবার দেখুন</string>
+    <string name="settings_replay_tour_subtitle">অ্যাপের ফিচার গাইডটি আবার চালু করুন</string>
+    <string name="offline_dialog_title">ইন্টারনেট সংযোগ বন্ধ আছে</string>
+    <string name="offline_dialog_body">অনলাইন ফিচার ব্যবহার করতে অনুগ্রহ করে Wi-Fi বা মোবাইল ডেটা চালু করুন। তবে আপনার অফলাইন পিডিএফ রিডার ও স্ক্যান টুলসগুলো স্বাভাবিকভাবে কাজ করবে।</string>
+    <string name="offline_action_turn_on">ইন্টারনেট চালু করুন</string>
+    <string name="offline_action_continue">অফলাইনে চালিয়ে যান</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "ALI PDF Scanner",
+  "description": "Fast offline-first PDF scanner and reader with camera scan-to-PDF, ID card scan, on-device OCR, image-to-PDF, merge, split, and English/Bengali support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

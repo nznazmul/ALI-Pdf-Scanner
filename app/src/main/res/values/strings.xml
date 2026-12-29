@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ALI PDF Scanner</string>
+    <string name="brand_subtitle">Document Scanner &amp; PDF Reader</string>
+
+    <!-- Tabs -->
+    <string name="tab_all_files">All Files</string>
+    <string name="tab_recent">Recent</string>
+    <string name="tab_favorites">Favorites</string>
+
+    <!-- Home top bar & search -->
+    <string name="search_hint">Search PDF files…</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_sort">Sort files</string>
+    <string name="cd_settings">Settings and info</string>
+    <string name="cd_open_file_picker">Open PDF from device</string>
+    <string name="cd_refresh">Refresh file list</string>
+    <string name="cd_more_actions">More actions for %1$s</string>
+    <string name="cd_favorite_toggle">Toggle favorite for %1$s</string>
+    <string name="cd_locked_pdf">Password-protected PDF</string>
+    <string name="cd_pdf_thumbnail">Preview thumbnail of %1$s</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_app_logo">ALI PDF Logo</string>
+
+    <!-- Sort -->
+    <string name="sort_by">Sort by</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_date">Date modified</string>
+    <string name="sort_size">File size</string>
+    <string name="sort_ascending">Ascending</string>
+    <string name="sort_descending">Descending</string>
+
+    <!-- Storage permission banner & rationale -->
+    <string name="permission_banner_title">Show all PDFs on your device</string>
+    <string name="permission_banner_body">Allow storage access to automatically list PDFs from all folders, or pick a file anytime without extra permissions.</string>
+    <string name="action_grant_access">Allow access</string>
+    <string name="action_open_file">Open file</string>
+    <string name="permission_rationale_title">All files access required</string>
+    <string name="permission_rationale_message">ALI PDF uses All files access solely to scan and display PDF files stored across your device folders (Downloads, Documents, etc.). Your files remain on your device and are never uploaded.\n\nIf you prefer not to grant this permission, you can still open any PDF using the system file picker.</string>
+    <string name="permission_rationale_confirm">Open settings</string>
+    <string name="permission_rationale_dismiss">Use file picker instead</string>
+    <string name="permission_legacy_message">ALI PDF needs storage permission to list PDF files stored on your device. You can also open any PDF directly with the system file picker.</string>
+    <string name="permission_granted_label">Full access granted</string>
+    <string name="permission_limited_label">Using file picker mode</string>
+
+    <!-- Empty states -->
+    <string name="empty_all_title">No PDFs found</string>
+    <string name="empty_all_body">Tap the + button to open a PDF from your device, or grant storage access to scan all folders.</string>
+    <string name="empty_recent_title">No recent files yet</string>
+    <string name="empty_recent_body">Documents you open from your library or save from other apps appear here with your last-read page.</string>
+    <string name="empty_favorites_title">No favorites yet</string>
+    <string name="empty_favorites_body">Tap the heart icon on any PDF to keep it within quick reach.</string>
+    <string name="empty_search_title">No matching PDFs</string>
+    <string name="empty_search_body">Try a different search keyword.</string>
+
+    <!-- File metadata & badges -->
+    <string name="label_page_progress">Page %1$d of %2$d</string>
+    <string name="label_encrypted">Protected</string>
+    <string name="label_saved_in_app">In library</string>
+    <string name="label_temporary_file">Temporary copy</string>
+    <string name="label_pages_count">%1$d pages</string>
+    <string name="label_single_page">1 page</string>
+    <string name="label_unknown">Unknown</string>
+    <string name="label_yes">Yes</string>
+    <string name="label_no">No</string>
+
+    <!-- File actions -->
+    <string name="action_share">Share</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_details">Details</string>
+    <string name="action_add_favorite">Add to favorites</string>
+    <string name="action_remove_favorite">Remove from favorites</string>
+    <string name="action_save_to_library">Save to library</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_close">Close</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_open">Open</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Rename dialog -->
+    <string name="rename_title">Rename PDF</string>
+    <string name="rename_label">File name</string>
+    <string name="rename_empty_error">Enter a valid file name.</string>
+    <string name="rename_invalid_chars">Avoid special characters like / \\ : * ? \" &lt; &gt; |</string>
+    <string name="rename_failed">Unable to rename this file. It may be read-only or managed by another app.</string>
+    <string name="rename_success">File renamed</string>
+    <string name="rename_unsupported">This file provider does not support renaming.</string>
+
+    <!-- Delete dialog -->
+    <string name="delete_title">Delete PDF?</string>
+    <string name="delete_message">\"%1$s\" will be permanently removed from your device.</string>
+    <string name="delete_failed">Unable to delete this file. It may be read-only.</string>
+    <string name="delete_success">File deleted</string>
+    <string name="delete_unsupported">This file provider does not support deletion.</string>
+
+    <!-- Details dialog -->
+    <string name="details_title">File details</string>
+    <string name="details_name">Name</string>
+    <string name="details_size">Size</string>
+    <string name="details_modified">Modified</string>
+    <string name="details_pages">Pages</string>
+    <string name="details_password">Password-protected</string>
+    <string name="details_location">Location</string>
+    <string name="details_source_device">Device storage</string>
+    <string name="details_source_library">ALI PDF Library</string>
+    <string name="details_source_content">Content provider URI</string>
+
+    <!-- Share & Save to library -->
+    <string name="share_chooser_title">Share PDF via</string>
+    <string name="share_failed">Could not share this file.</string>
+    <string name="save_to_library_banner">Opened from another app without permanent access. Save to keep it in Recent &amp; Favorites.</string>
+    <string name="save_to_library_success">Saved to ALI PDF library</string>
+    <string name="save_to_library_failed">Could not save a copy to the library.</string>
+
+    <!-- Reader controls -->
+    <string name="reader_page_indicator">%1$d / %2$d</string>
+    <string name="reader_loading">Opening document…</string>
+    <string name="reader_decrypting">Unlocking document…</string>
+    <string name="reader_scroll_vertical">Vertical scroll</string>
+    <string name="reader_scroll_horizontal">Page swipe</string>
+    <string name="reader_night_mode">Night mode</string>
+    <string name="reader_jump_title">Jump to page</string>
+    <string name="reader_jump_hint">Page number (1–%1$d)</string>
+    <string name="reader_jump_go">Go</string>
+    <string name="reader_jump_invalid">Enter a number between 1 and %1$d.</string>
+    <string name="reader_resumed_snackbar">Resumed at page %1$d</string>
+    <string name="cd_toggle_scroll_mode">Toggle vertical scroll or page swipe</string>
+    <string name="cd_toggle_night_mode">Toggle reader night mode</string>
+    <string name="cd_jump_to_page">Jump to page</string>
+    <string name="cd_pdf_page">Page %1$d</string>
+    <string name="cd_toggle_password">Show or hide password</string>
+
+    <!-- Password dialog -->
+    <string name="password_title">Password required</string>
+    <string name="password_message">\"%1$s\" is encrypted. Enter the password to open it. Decrypted temp files are deleted when you close the document and on every app start.</string>
+    <string name="password_hint">PDF password</string>
+    <string name="password_wrong">Incorrect password. Please try again.</string>
+    <string name="password_empty">Please enter a password.</string>
+    <string name="password_unlock">Unlock</string>
+
+    <!-- Errors -->
+    <string name="error_corrupt_title">Cannot open this PDF</string>
+    <string name="error_corrupt_message">This file appears to be corrupted, incomplete, or not a valid PDF document.</string>
+    <string name="error_access_title">File unavailable</string>
+    <string name="error_access_message">ALI PDF could not read this file. It may have been moved, deleted, or permission expired.</string>
+    <string name="error_out_of_memory">This file could not be opened due to limited device memory. Close other apps and try again.</string>
+
+    <!-- Settings sheet -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_english">English</string>
+    <string name="lang_bengali">বাংলা</string>
+    <string name="settings_storage">Storage access</string>
+    <string name="settings_manage_storage">Manage access</string>
+    <string name="settings_ad_privacy">Ad privacy options</string>
+    <string name="settings_ad_privacy_subtitle">Manage consent preferences for ads</string>
+    <string name="settings_legal_section">Legal &amp; Info</string>
+    <string name="menu_privacy_policy">Privacy Policy</string>
+    <string name="menu_terms_conditions">Terms &amp; Conditions</string>
+    <string name="menu_about">About ALI PDF</string>
+
+    <!-- Favorites snackbars -->
+    <string name="favorite_added">Added to favorites</string>
+    <string name="favorite_removed">Removed from favorites</string>
+
+    <!-- About screen -->
+    <string name="about_version">Version %1$s</string>
+    <string name="about_description">ALI PDF Scanner is a fast, private Android document scanner and PDF reader in English and Bengali. Scan papers to PDF, capture both sides of an ID card on one sheet, extract English text offline, convert photos to PDF, merge or split documents, and read large PDFs smoothly.</string>
+    <string name="about_features_heading">Included Features</string>
+    <string name="about_features_body">• Camera Scan to PDF (ML Kit Document Scanner + CameraX fallback)\n• ID Card Scan (front &amp; back on a single A4 PDF)\n• Image to Text offline OCR (English / Latin script)\n• Import Images to PDF via system Photo Picker\n• Merge &amp; Split PDF tools\n• Smooth reader with zoom, night mode, password support &amp; English/Bengali language switching</string>
+    <string name="about_licenses_heading">Open-Source Notices</string>
+    <string name="about_licenses_body">• Apache PDFBox / PdfBox-Android — Apache License 2.0\n• AndroidX (Jetpack Compose, Room, DataStore, AppCompat) — Apache License 2.0\n• Material Components &amp; Icons — Apache License 2.0\n• Kotlin Coroutines — Apache License 2.0\n• Lora, Plus Jakarta Sans, Noto Sans Bengali — SIL Open Font License 1.1</string>
+    <string name="about_legal_heading">Legal</string>
+    <string name="about_roadmap_heading">Planned Later</string>
+    <string name="about_roadmap_body">PDF bookmarks, highlights, and Office document viewing (DOCX, XLSX, PPTX) are planned for future updates.</string>
+
+    <!-- Terms & Conditions -->
+    <string name="terms_updated">Last updated: December 2026</string>
+    <string name="terms_section_1_title">1. Acceptance of Terms</string>
+    <string name="terms_section_1_body">By installing or using ALI PDF, you agree to these Terms &amp; Conditions. If you do not agree, please discontinue use of the application.</string>
+    <string name="terms_section_2_title">2. Permitted Use</string>
+    <string name="terms_section_2_body">ALI PDF grants you a limited, non-exclusive, revocable license to view, organize, rename, share, and delete PDF files on your own Android device using the Phase 1 features provided.</string>
+    <string name="terms_section_3_title">3. Your Documents &amp; Responsibility</string>
+    <string name="terms_section_3_body">You are solely responsible for the documents you open, share, rename, or delete. Deleting a file through ALI PDF permanently removes that file when permitted by the operating system or file provider. Always keep backups of important documents.</string>
+    <string name="terms_section_4_title">4. Advertising</string>
+    <string name="terms_section_4_body">ALI PDF is supported by Google AdMob advertising (banner ads on the home screen and occasional interstitial ads after closing a PDF). No ads are displayed during app launch or while reading a document.</string>
+    <string name="terms_section_5_title">5. No Warranty &amp; Limitation of Liability</string>
+    <string name="terms_section_5_body">ALI PDF is provided \"as is\" without warranties of any kind. We are not liable for data loss, corrupted source files, third-party ad content, or inability to open non-standard or damaged PDFs.</string>
+    <string name="terms_section_6_title">6. Changes to These Terms</string>
+    <string name="terms_section_6_body">We may update these terms in future app versions (including when new features are introduced). Continued use after an update indicates acceptance.</string>
+
+    <!-- Privacy Policy -->
+    <string name="privacy_updated">Last updated: December 2026</string>
+    <string name="privacy_section_1_title">1. Your PDF Files Stay on Your Device</string>
+    <string name="privacy_section_1_body">ALI PDF has no user accounts, no cloud sync, and does not upload, read, or transmit your PDF contents, file names, passwords, reading progress, recents, or favorites to our servers. Saved PDF copies, cached thumbnails, and the local database are excluded from Android Auto Backup and device-transfer extraction rules.</string>
+    <string name="privacy_section_2_title">2. Password-Protected PDFs &amp; Thumbnails</string>
+    <string name="privacy_section_2_body">ALI PDF never generates or caches preview thumbnails for password-protected PDFs; a lock icon is shown instead. When you unlock an encrypted PDF, a temporary decrypted file is stored strictly in private app cache and deleted when you close the document as well as on every app start.</string>
+    <string name="privacy_section_3_title">3. Advertising &amp; Data Collected by Google AdMob</string>
+    <string name="privacy_section_3_body">ALI PDF displays ads served by Google AdMob using the Google Mobile Ads SDK. Before ads are initialized or loaded, ALI PDF uses Google\'s User Messaging Platform (UMP) SDK to request consent where required. Even if the consent check fails (such as offline), ALI PDF initializes ads only when ConsentInformation.canRequestAds() returns true.\n\nThe Google Mobile Ads SDK may automatically collect and share the following data types (all encrypted in transit via HTTPS/TLS) for advertising, analytics, fraud prevention, security, and compliance:\n\n• Approximate location (inferred from IP address)\n• App interactions (launches, taps, and ad interactions)\n• Diagnostics &amp; app performance (launch time, hang rate, energy/SDK telemetry)\n• Device or other identifiers (Android Advertising ID, App Set ID)</string>
+    <string name="privacy_section_4_title">4. Managing Your Consent &amp; Privacy Choices</string>
+    <string name="privacy_section_4_body">Where required by law (such as the EEA/UK), you can review or withdraw ad consent at any time from Settings → Ad privacy options. You can also reset or delete your Android Advertising ID in your device\'s Google settings. Review Google\'s privacy policy at policies.google.com/privacy for details on how Google processes ad data.</string>
+    <string name="privacy_section_5_title">5. Storage Permissions</string>
+    <string name="privacy_section_5_body">Storage permission (Android 8–10) or All files access (Android 11+) is used solely to list PDF files stored across device folders. You may decline this permission and still open PDFs via the zero-permission system file picker.</string>
+    <string name="privacy_section_6_title">6. Camera Scanner, Photo Picker &amp; On-Device OCR</string>
+    <string name="privacy_section_6_body">The primary document scanner uses Google Play Services ML Kit Document Scanner with zero runtime camera permission. If Play Services is unavailable, the optional CameraX fallback requests Camera permission only when you choose to scan. Gallery imports use the zero-permission Android Photo Picker. OCR text recognition runs strictly on your device. Temporary scan images are deleted automatically after saving and on every app start.</string>
+    <string name="privacy_open_google_policy">View Google Privacy Policy</string>
+    <string name="privacy_manage_consent">Open ad privacy options</string>
+    <string name="privacy_browser_error">No browser app found to open this link.</string>
+    <string name="consent_form_error">Could not open privacy options right now.</string>
+    <string name="ad_banner_placeholder">Ad space</string>
+
+    <!-- Phase 2: Merge PDF Tool -->
+    <string name="cd_tools">PDF tools</string>
+    <string name="merge_title">Merge PDF</string>
+    <string name="merge_subtitle">Combine two or more PDFs in order</string>
+    <string name="merge_clear_all">Clear</string>
+    <string name="merge_empty_title">Select PDFs to merge</string>
+    <string name="merge_empty_body">Pick two or more PDF files from your device or your ALI PDF library, arrange their order, and combine them into one document.</string>
+    <string name="merge_add_from_device">From device</string>
+    <string name="merge_add_from_library">From library</string>
+    <string name="merge_queue_summary">%1$d files selected</string>
+    <string name="merge_queue_summary_pages">%1$d files · %2$d pages</string>
+    <string name="merge_button">Merge PDFs</string>
+    <string name="merge_need_two_hint">Select at least 2 PDF files to merge</string>
+    <string name="merge_status_inspecting">Checking…</string>
+    <string name="merge_status_locked_tap">Protected · Tap to unlock</string>
+    <string name="merge_status_unlocked">Unlocked for merge</string>
+    <string name="merge_status_corrupt">Unreadable or corrupt</string>
+    <string name="merge_duplicates_skipped">%1$d duplicate file(s) skipped</string>
+    <string name="cd_move_up">Move %1$s up</string>
+    <string name="cd_move_down">Move %1$s down</string>
+    <string name="cd_remove_file">Remove %1$s from list</string>
+
+    <!-- Library picker sheet -->
+    <string name="merge_picker_title">Add from library</string>
+    <string name="merge_picker_empty">No PDFs available in your library yet.</string>
+    <string name="merge_picker_add_count">Add (%1$d)</string>
+
+    <!-- Merge password prompt -->
+    <string name="merge_password_message">\"%1$s\" is password-protected. Enter the password to unlock it for this merge. Your password stays only in memory and temporary decrypted files are deleted automatically.</string>
+    <string name="merge_password_verifying">Checking password…</string>
+
+    <!-- Merge output name dialog -->
+    <string name="merge_name_title">Save merged PDF</string>
+    <string name="merge_name_label">Output file name</string>
+    <string name="merge_name_helper">Saved to your ALI PDF library</string>
+
+    <!-- Merge progress dialog -->
+    <string name="merge_progress_title">Merging PDFs…</string>
+    <string name="merge_progress_preparing">Preparing file %1$d of %2$d…</string>
+    <string name="merge_progress_combining">Combining documents…</string>
+
+    <!-- Merge success dialog -->
+    <string name="merge_success_title">PDF merged</string>
+    <string name="merge_success_body">Saved in your ALI PDF library.</string>
+    <string name="merge_done">Done</string>
+
+    <!-- Merge error dialog -->
+    <string name="merge_error_title">Merge failed</string>
+    <string name="merge_error_missing_password">\"%1$s\" requires a password before merging.</string>
+    <string name="merge_error_wrong_password">Incorrect password for \"%1$s\".</string>
+    <string name="merge_error_corrupt">\"%1$s\" appears corrupted or unreadable.</string>
+    <string name="merge_error_access">Could not read \"%1$s\". Permission may have expired or the file moved.</string>
+    <string name="merge_error_oom">Not enough memory to merge these files. Try fewer files at a time.</string>
+    <string name="merge_error_generic">Could not complete the merge. Please try again.</string>
+    <string name="merge_remove_problem_file">Remove file</string>
+
+    <!-- Tools bottom sheet -->
+    <string name="tools_sheet_title">PDF Tools</string>
+    <string name="tools_merge_subtitle">Combine two or more PDFs in order</string>
+    <string name="tools_split_title">Split PDF</string>
+    <string name="tools_split_subtitle">Extract page ranges or individual pages</string>
+
+    <!-- Phase 2b: Split PDF Tool -->
+    <string name="split_title">Split PDF</string>
+    <string name="split_subtitle">Extract page ranges or individual pages</string>
+    <string name="split_empty_title">Select a PDF to split</string>
+    <string name="split_empty_body">Choose a PDF from your device or library to extract specific pages, split ranges, or save every page separately.</string>
+    <string name="split_change_file">Change</string>
+    <string name="split_mode_label">Split mode</string>
+    <string name="split_mode_one_pdf">One PDF</string>
+    <string name="split_mode_by_range">By range</string>
+    <string name="split_mode_each_page">Each page</string>
+    <string name="split_mode_one_desc">Combine all selected pages into a single new PDF.</string>
+    <string name="split_mode_range_desc">Save each comma-separated page or range as its own PDF.</string>
+    <string name="split_mode_each_desc">Save each selected page separately. Leave blank to split every page.</string>
+    <string name="split_range_label">Pages or ranges</string>
+    <string name="split_range_hint">e.g. 1-3, 5, 8-10</string>
+    <string name="split_range_each_hint">Leave blank for all pages (e.g. 1-4, 7)</string>
+    <string name="split_preset_all">All</string>
+    <string name="split_preset_first_half">First half</string>
+    <string name="split_preset_second_half">Second half</string>
+    <string name="split_range_error_empty">Enter page numbers or ranges.</string>
+    <string name="split_range_error_syntax">Use numbers, hyphens, and commas (e.g. 1-3, 5).</string>
+    <string name="split_range_error_bounds">Enter pages between 1 and %1$d.</string>
+    <string name="split_range_error_reversed">Range start must be less than or equal to end.</string>
+    <string name="split_preview_single">Will create 1 PDF</string>
+    <string name="split_preview_multi">Will create %1$d PDFs</string>
+    <string name="split_output_prefix_label">Output file prefix</string>
+    <string name="split_output_prefix_helper">Saved to your ALI PDF library</string>
+    <string name="split_button">Split PDF</string>
+    <string name="split_button_unlock">Unlock &amp; Split</string>
+    <string name="split_picker_title">Choose a PDF</string>
+    <string name="split_password_message">\"%1$s\" is password-protected. Enter the password to unlock it for splitting. Your password stays only in memory and temporary files are deleted automatically.</string>
+    <string name="split_progress_title">Splitting PDF…</string>
+    <string name="split_progress_step">Creating file %1$d of %2$d…</string>
+    <string name="split_success_title_single">PDF extracted</string>
+    <string name="split_success_title_multi">%1$d PDFs created</string>
+    <string name="split_success_body">Saved in your ALI PDF library.</string>
+    <string name="split_error_title">Split failed</string>
+    <string name="split_error_missing_password">Enter the PDF password before splitting.</string>
+    <string name="split_error_wrong_password">Incorrect password. Please try again.</string>
+    <string name="split_error_corrupt">This PDF appears corrupted or unreadable.</string>
+    <string name="split_error_access">Could not read this file. Permission may have expired or it was moved.</string>
+    <string name="split_error_oom">Not enough memory to split this file. Try fewer pages at a time.</string>
+    <string name="split_error_no_pages">No valid pages selected to split.</string>
+    <string name="split_error_generic">Could not complete the split. Please try again.</string>
+    <string name="split_status_unlocked">Unlocked for split</string>
+    <string name="split_open_first">Open first</string>
+
+    <!-- Redesign & Navigation -->
+    <string name="brand_prefix">ALI PDF</string>
+    <string name="brand_suffix">Scanner</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_tools">Tools</string>
+    <string name="tab_scanned">Scanned</string>
+    <string name="label_scanned_badge">Scanned</string>
+    <string name="cd_scan_document">Scan document to PDF</string>
+    <string name="empty_scanned_title">No scanned PDFs yet</string>
+    <string name="empty_scanned_body">Scan paper documents, ID cards, or import photos to see them right here.</string>
+    <string name="action_scan_now">Scan now</string>
+
+    <!-- Quick Actions -->
+    <string name="quick_id_card">ID Card</string>
+    <string name="quick_image_to_text">Image to Text</string>
+    <string name="quick_scan_photo">Scan Photo</string>
+    <string name="quick_import_files">Import Files</string>
+
+    <!-- Tools Hub -->
+    <string name="tools_hub_title">All PDF Tools</string>
+    <string name="tools_hub_subtitle">Scan, convert, extract text, and organize documents offline.</string>
+    <string name="tools_section_capture">Capture &amp; Convert</string>
+    <string name="tools_section_organize">Organize PDF</string>
+    <string name="tool_scan_pdf_title">Camera Scan to PDF</string>
+    <string name="tool_scan_pdf_subtitle">Multi-page scan with edge crop &amp; filters</string>
+    <string name="tool_id_card_title">ID Card Scan</string>
+    <string name="tool_id_card_subtitle">Front &amp; back on one printable A4 PDF</string>
+    <string name="tool_ocr_title">Image to Text (OCR)</string>
+    <string name="tool_ocr_subtitle">Extract English/Latin text offline</string>
+    <string name="tool_images_to_pdf_title">Import Images to PDF</string>
+    <string name="tool_images_to_pdf_subtitle">Pick photos, reorder, and export PDF</string>
+
+    <!-- Shared Scanner UI -->
+    <string name="scan_saved_title">PDF saved to library</string>
+    <string name="scan_saved_body">Your new PDF is ready to open or share.</string>
+    <string name="action_done">Done</string>
+    <string name="scan_save_failed">Could not save the scanned PDF. Please try again.</string>
+    <string name="mlkit_fallback_notice">Using built-in scanner on this device.</string>
+    <string name="scan_output_name_label">File name</string>
+    <string name="scan_saving_progress">Saving %1$d of %2$d…</string>
+    <string name="action_save_pdf">Save as PDF</string>
+    <string name="action_rotate">Rotate</string>
+    <string name="action_crop">Crop edges</string>
+    <string name="action_move_up">Move up</string>
+    <string name="action_move_down">Move down</string>
+    <string name="action_add_page">Add page</string>
+    <string name="action_next">Review</string>
+    <string name="action_scan">Scan</string>
+    <string name="action_retake">Retake</string>
+    <string name="action_gallery">Gallery</string>
+    <string name="action_camera">Camera</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_save_as_pdf">Save text as PDF</string>
+    <string name="cd_scan_preview">Scanned page preview</string>
+    <string name="cd_toggle_flash">Toggle flash</string>
+
+    <!-- CameraX Fallback -->
+    <string name="camera_permission_title">Camera access needed</string>
+    <string name="camera_permission_rationale_body">Allow camera access to scan documents into PDF files directly on your device. Images stay private and are never uploaded.</string>
+    <string name="camera_permission_denied_body">Camera permission is turned off. Open app settings to allow camera access for document scanning.</string>
+    <string name="action_allow_camera">Allow camera</string>
+    <string name="action_open_settings">Open settings</string>
+    <string name="camerax_fallback_badge">Document Scanner</string>
+    <string name="camera_capture_error">Could not capture photo. Please try again.</string>
+    <string name="camera_unavailable_error">Camera is unavailable on this device. You can pick photos from your gallery instead.</string>
+    <string name="cd_pick_gallery">Pick photo from gallery</string>
+    <string name="scan_review_title">Review (%1$d)</string>
+    <string name="scan_filter_label">Enhancement filter</string>
+    <string name="filter_original">Original</string>
+    <string name="filter_enhanced">Enhanced</string>
+    <string name="filter_grayscale">Grayscale</string>
+    <string name="filter_bw">B&amp;W</string>
+    <string name="crop_edges_title">Trim edges</string>
+    <string name="crop_top">Top margin</string>
+    <string name="crop_bottom">Bottom margin</string>
+    <string name="crop_left">Left margin</string>
+    <string name="crop_right">Right margin</string>
+
+    <!-- ID Card Scan -->
+    <string name="idcard_intro">Capture both sides of an ID card to arrange them cleanly on a single A4 PDF page.</string>
+    <string name="idcard_front_label">Front side</string>
+    <string name="idcard_back_label">Back side</string>
+    <string name="idcard_tap_to_capture">Tap to scan or pick from gallery</string>
+    <string name="idcard_swap_sides">Swap front and back</string>
+    <string name="idcard_layout_label">Page layout</string>
+    <string name="idcard_layout_stacked">Stacked</string>
+    <string name="idcard_layout_side_by_side">Side by side</string>
+    <string name="idcard_create_pdf">Create ID Card PDF</string>
+    <string name="idcard_saving">Creating PDF…</string>
+    <string name="idcard_save_failed">Could not create the ID card PDF. Please check both images and try again.</string>
+
+    <!-- Image to Text (OCR) -->
+    <string name="ocr_script_notice">Offline OCR supports English &amp; Latin script on-device. Bengali script recognition is not included in the offline ML Kit model.</string>
+    <string name="ocr_recognizing">Extracting text on device…</string>
+    <string name="ocr_no_text_found">No readable English/Latin text was found in this image.</string>
+    <string name="ocr_failed">Could not process this image for text recognition.</string>
+    <string name="ocr_save_pdf_failed">Could not save the extracted text as PDF.</string>
+    <string name="ocr_result_label">Extracted text</string>
+    <string name="ocr_counts">%1$d words · %2$d chars</string>
+    <string name="ocr_placeholder">Extracted text will appear here…</string>
+    <string name="ocr_copied_toast">Text copied to clipboard</string>
+    <string name="ocr_pdf_heading">Scanned Text</string>
+
+    <!-- Import Images to PDF -->
+    <string name="imgpdf_empty_title">Convert photos to PDF</string>
+    <string name="imgpdf_empty_body">Select one or more photos using the private system Photo Picker—no storage permission required.</string>
+    <string name="action_select_images">Select images</string>
+    <string name="action_add_images">Add more images</string>
+    <string name="imgpdf_page_size">Page size</string>
+    <string name="imgpdf_quality">Quality</string>
+    <string name="page_size_a4">A4</string>
+    <string name="page_size_letter">Letter</string>
+    <string name="page_size_fit">Fit image</string>
+    <string name="quality_compact">Compact</string>
+    <string name="quality_balanced">Balanced</string>
+    <string name="quality_high">High</string>
+    <string name="imgpdf_page_label">Page %1$d</string>
+    <string name="imgpdf_create_count">Create PDF (%1$d)</string>
+    <string name="imgpdf_save_failed">Could not build PDF from the selected images.</string>
+
+    <!-- Onboarding replay & Offline internet prompt -->
+    <string name="settings_replay_tour">Replay App Tour</string>
+    <string name="settings_replay_tour_subtitle">View the quick feature guide again</string>
+    <string name="offline_dialog_title">No internet connection</string>
+    <string name="offline_dialog_body">Please turn on Wi-Fi or mobile data to use online features like updates and ads. Your offline PDF reader and scan tools still work normally.</string>
+    <string name="offline_action_turn_on">Turn On Internet</string>
+    <string name="offline_action_continue">Continue Offline</string>
+</resources>
